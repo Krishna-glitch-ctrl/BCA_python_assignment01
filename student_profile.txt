@@ -1,0 +1,10 @@
+STUDENT PROFILE
+------------------------------
+Name: Krishna
+Roll_no: 2501660036
+Program: BCA Cybersecurity
+University: K.R. Mangalam
+City: Gurugram
+Age: 21
+Hobby: Reading , soccer, coding
+------------------------------
